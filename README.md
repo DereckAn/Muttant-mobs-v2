@@ -48,8 +48,9 @@ Advancements: all 24 tab advancements (root = entering a Derelict Laboratory) an
 
 Armour layer: the Husk, Frozen Zombie, Jungle Zombie and Wither Skeleton show worn armour and head items (skulls, pumpkins), each piece placed on the mutant's own bones (`client/armour/MutantArmourLayer`).
 
+Blaze extras: heat hearts (burning heart sprites at full heat, `mixin/client/HeartTypeMixin`, toggled by "Retexture Hearts When Heated") and the Rodling Checker side list: switch to any of your Rodlings within 20 blocks, or tick several and change their settings and name together.
+
 Deferred to later passes:
-- Blaze extras: the heat hearts HUD, and the Rodling Checker's list for switching between and bulk-editing nearby Rodlings.
 - Mutation extras: the glowing overlay drawn on a mob while it mutates, and Mutant Shulkers at End City sentry spots (that one only happens if a datapack turns natural spawns on).
 - Custom "mutant" boss-bar textures. The bar is a vanilla one for now, and it's off by default in the config anyway.
 

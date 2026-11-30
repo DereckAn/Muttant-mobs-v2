@@ -101,6 +101,8 @@ public class MutantMore implements ModInitializer {
       });
       PayloadTypeRegistry.serverboundPlay().register(com.alexander.mutantmore.network.RodlingSettingsPayload.TYPE, com.alexander.mutantmore.network.RodlingSettingsPayload.CODEC);
       ServerPlayNetworking.registerGlobalReceiver(com.alexander.mutantmore.network.RodlingSettingsPayload.TYPE, (payload, context) -> payload.apply(context.player()));
+      PayloadTypeRegistry.serverboundPlay().register(com.alexander.mutantmore.network.OpenRodlingCheckerPayload.TYPE, com.alexander.mutantmore.network.OpenRodlingCheckerPayload.CODEC);
+      ServerPlayNetworking.registerGlobalReceiver(com.alexander.mutantmore.network.OpenRodlingCheckerPayload.TYPE, (payload, context) -> payload.apply(context.player()));
       com.alexander.mutantmore.gui.RodlingCheckerMenu.TYPE.getClass();
       // Mutant Blaze Shields eat one hit each (was LivingHurtEvent with the damage set to 0)
       net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents.ALLOW_DAMAGE.register(

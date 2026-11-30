@@ -11,7 +11,7 @@ import net.minecraftforge.common.ForgeConfigSpec.ConfigValue;
 
 /**
  * Screen overlays that fade in with your heat (was HeatOverlay); each one is toggled in the heat client config.
- * ponytail: the "heat hearts" (burning heart icons at full heat) aren't ported; they need a mixin into the 26.x heart rendering.
+ * The "heat hearts" are swapped in by HeartTypeMixin.
  */
 public final class HeatClient {
    private HeatClient() {
