@@ -54,8 +54,7 @@ Mutation overlay: a mob being mutated gets the original's tinted dissolve overla
 
 End City sentries: when a datapack turns on `spawnsNaturally` for the shulker mutation type, each End City sentry spot has a 1 in `naturalSpawnChance` chance of a Mutant Shulker instead (`mixin/EndCityPieceMixin`).
 
-Deferred to later passes:
-- Custom "mutant" boss-bar textures. The bar is a vanilla one for now, and it's off by default in the config anyway.
+Boss bars: mutant boss bars use the original's custom textures (`mixin/client/BossHealthOverlayMixin`); the bar name carries an invisible style marker instead of the original's text suffix.
 
 ## How the port was made
 

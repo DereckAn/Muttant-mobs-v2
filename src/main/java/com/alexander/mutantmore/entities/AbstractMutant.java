@@ -44,8 +44,9 @@ public abstract class AbstractMutant extends Monster implements IMutatable {
    /** Set by the client entrypoint; starts/keeps this mutant's battle music. No-op on a dedicated server. */
    public static Consumer<AbstractMutant> battleMusicHook = mutant -> {};
 
-   // ponytail: plain vanilla boss bar; the original's custom "mutant" bar textures need a BossHealthOverlay mixin (later pass)
-   public ServerBossEvent bossEvent = new ServerBossEvent(Mth.createInsecureUUID(this.random), this.getDisplayName(), BossBarColor.WHITE, BossBarOverlay.PROGRESS);
+   /** Invisible marker on the boss bar name; the client draws the "mutant" bar textures for it (BossHealthOverlayMixin). Was a text suffix. */
+   public static final String BOSS_BAR_TAG = "mutantmore:mutant_boss_bar";
+   public ServerBossEvent bossEvent = new ServerBossEvent(Mth.createInsecureUUID(this.random), this.bossBarName(), BossBarColor.WHITE, BossBarOverlay.PROGRESS);
    private int destroyBlocksTick;
    private static final EntityDataAccessor<Integer> TARGETED_ENTITY_ID = SynchedEntityData.defineId(AbstractMutant.class, EntityDataSerializers.INT);
 
@@ -79,18 +80,22 @@ public abstract class AbstractMutant extends Monster implements IMutatable {
    /** The battle music tracks (played together); was getBattleMusic() returning client sound instances. */
    public abstract List<SoundEvent> getBattleMusicSounds();
 
+   private Component bossBarName() {
+      return this.getDisplayName().copy().withStyle(style -> style.withInsertion(BOSS_BAR_TAG));
+   }
+
    @Override
    protected void readAdditionalSaveData(ValueInput input) {
       super.readAdditionalSaveData(input);
       if (this.hasCustomName()) {
-         this.bossEvent.setName(this.getDisplayName());
+         this.bossEvent.setName(this.bossBarName());
       }
    }
 
    @Override
    public void setCustomName(@Nullable Component name) {
       super.setCustomName(name);
-      this.bossEvent.setName(this.getDisplayName());
+      this.bossEvent.setName(this.bossBarName());
    }
 
    @Override

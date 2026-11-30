@@ -20,7 +20,8 @@
     "client.HumanoidModelMixin",
     "client.MusicManagerMixin",
     "client.HeartTypeMixin",
-    "client.LivingEntityRendererMixin"
+    "client.LivingEntityRendererMixin",
+    "client.BossHealthOverlayMixin"
   ],
   "injectors": {
     "defaultRequire": 1
