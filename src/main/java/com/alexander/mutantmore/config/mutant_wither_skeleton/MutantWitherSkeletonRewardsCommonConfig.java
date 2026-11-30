@@ -26,8 +26,8 @@ public class MutantWitherSkeletonRewardsCommonConfig {
    public static final ConfigValue<Integer> armour_leggings_armour_value;
    public static final ConfigValue<Integer> armour_boots_armour_value;
    public static final ConfigValue<Integer> armour_enchantment_value;
-   public static final ConfigValue<Float> armour_armour_toughness;
-   public static final ConfigValue<Float> armour_knockback_resistance;
+   public static final ConfigValue<Double> armour_armour_toughness;
+   public static final ConfigValue<Double> armour_knockback_resistance;
    public static final ConfigValue<Double> bomb_detection_range;
    public static final ConfigValue<Double> bomb_damage_range;
    public static final ConfigValue<Integer> bomb_wither_length;
@@ -58,7 +58,7 @@ public class MutantWitherSkeletonRewardsCommonConfig {
    );
       scimitar_attack_wither_level = BUILDER.define(List.of("Attack Wither Effect Level (default: 0)"), 0);
       scimitar_durability = BUILDER.define(List.of("Durability (default: 350)"), 350);
-      scimitar_attack_speed = BUILDER.define(List.of("Attack Speed (default: -2.6)"), -2.6);
+      scimitar_attack_speed = BUILDER.comment("Default: -2.6").define(List.of("Attack Speed"), -2.6);
       scimitar_attack_damage = BUILDER.define(List.of("Attack Damage (default: 6)"), 6.0);
       scimitar_enchantment_value = BUILDER.define(List.of("Enchantment Value (default: 15)"), 15);
       BUILDER.pop();
@@ -67,18 +67,18 @@ public class MutantWitherSkeletonRewardsCommonConfig {
       List.of("Durability Multiplier (end result is D * this, (D is 11 for helmet, 16 for chestplate, 15 for leggings, or 13 for boots), default: 17)"), 17
    );
       armour_helmet_armour_value = BUILDER.define(List.of("Helmet Armour Value (default: 3)"), 3);
-      armour_helmet_attack_speed_increase = BUILDER.define(List.of("Helmet Attack Speed Increase (default: 0.25)"), 0.25);
+      armour_helmet_attack_speed_increase = BUILDER.comment("Default: 0.25").define(List.of("Helmet Attack Speed Increase"), 0.25);
       armour_chestplate_armour_value = BUILDER.define(List.of("Chestplate Armour Value (default: 7)"), 7);
       armour_chestplate_damage_increase = BUILDER.define(List.of("Chestplate Attack Damage Increase (default: 2)"), 2.0);
       armour_leggings_armour_value = BUILDER.define(List.of("Leggings Armour Value (default: 6)"), 6);
       armour_boots_armour_value = BUILDER.define(List.of("Boots Armour Value (default: 3)"), 3);
       armour_enchantment_value = BUILDER.define(List.of("Enchantment Value (default: 15)"), 15);
-      armour_armour_toughness = BUILDER.define(List.of("Armour Toughness Value (default: 0)"), 0.0F);
-      armour_knockback_resistance = BUILDER.define(List.of("Knockback Resistance (default: 0.1)"), 0.1F);
+      armour_armour_toughness = BUILDER.define(List.of("Armour Toughness Value (default: 0)"), 0.0);
+      armour_knockback_resistance = BUILDER.comment("Default: 0.1").define(List.of("Knockback Resistance"), 0.1);
       BUILDER.pop();
       BUILDER.push("WITHER BOMB");
-      bomb_detection_range = BUILDER.define(List.of("Target Detection Range (in blocks, default: 7.5)"), 7.5);
-      bomb_damage_range = BUILDER.define(List.of("Damage Range (in blocks, default: 7.5)"), 7.5);
+      bomb_detection_range = BUILDER.comment("Default: 7.5").define(List.of("Target Detection Range (in blocks)"), 7.5);
+      bomb_damage_range = BUILDER.comment("Default: 7.5").define(List.of("Damage Range (in blocks)"), 7.5);
       bomb_wither_length = BUILDER.define(List.of("Wither Effect Duration (in ticks, default: 220)"), 220);
       bomb_wither_level = BUILDER.define(List.of("Wither Effect Level (default: 3)"), 3);
       bomb_slowness_length = BUILDER.define(List.of("Slowness Effect Duration (in ticks, default: 260)"), 260);

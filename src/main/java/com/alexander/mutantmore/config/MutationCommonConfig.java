@@ -26,8 +26,8 @@ public final class MutationCommonConfig {
       BUILDER = new Builder();
       formula_y_mutate_chance = BUILDER.define(List.of("Formula Y Mutate Chance (in percent, default: 10)"), 10);
       compound_z_mutate_chance = BUILDER.define(List.of("Compound Z Mutate Chance (in percent, default: 100)"), 100);
-      formula_y_cloud_movement_speed = BUILDER.define(List.of("Formula Y Cloud Movement Speed (default: 0.2)"), 0.2);
-      compound_z_cloud_movement_speed = BUILDER.define(List.of("Compound Z Cloud Movement Speed (default: 0.4)"), 0.4);
+      formula_y_cloud_movement_speed = BUILDER.comment("Default: 0.2").define(List.of("Formula Y Cloud Movement Speed"), 0.2);
+      compound_z_cloud_movement_speed = BUILDER.comment("Default: 0.4").define(List.of("Compound Z Cloud Movement Speed"), 0.4);
       mutation_cloud_search_range = BUILDER.define(
       List.of("Mutation Cloud Horizontal Targeting Range (in blocks, default: 12)"), 12.0
    );

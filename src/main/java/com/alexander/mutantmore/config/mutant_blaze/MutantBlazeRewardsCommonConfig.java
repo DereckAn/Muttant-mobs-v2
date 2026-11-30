@@ -28,7 +28,7 @@ public class MutantBlazeRewardsCommonConfig {
       BUILDER.push("HEATSTORM GENERATOR");
       generator_heat_range = BUILDER.define(List.of("Heat Zone Horizontal Radius (in blocks, default: 10)"), 10.0);
       generator_heat_range_y = BUILDER.define(List.of("Heat Zone Vertical Radius (in blocks, default: 5)"), 5.0);
-      generator_heat_speed = BUILDER.define(List.of("Heat Speed (per tick: default: 0.005)"), 0.005);
+      generator_heat_speed = BUILDER.comment("Default: 0.005").define(List.of("Heat Speed (per tick)"), 0.005);
       generator_heats_fire_immune_mobs = BUILDER.define(List.of("Affects Fire Immune Mobs (default: false)"), false);
       generator_heat_griefing = BUILDER.define(List.of("Heat Griefing (default: false)"), false);
       generator_heat_griefing_chance = BUILDER.define(

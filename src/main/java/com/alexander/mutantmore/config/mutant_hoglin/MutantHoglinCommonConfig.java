@@ -56,13 +56,13 @@ public final class MutantHoglinCommonConfig {
    public static final ConfigValue<Boolean> stomp_griefing;
    public static final ConfigValue<Boolean> stomp_griefing_drops_blocks;
    public static final ConfigValue<Boolean> death_griefing;
-   public static final ConfigValue<Float> enrage_amount;
+   public static final ConfigValue<Double> enrage_amount;
    public static final ConfigValue<Integer> enrage_duration;
    public static final ConfigValue<Integer> max_enrage_duration;
-   public static final ConfigValue<Float> enrage_lower_speed;
-   public static final ConfigValue<Float> enraged_speed_multiplier;
-   public static final ConfigValue<Float> enraged_damage_multiplier;
-   public static final ConfigValue<Float> enraged_knockback_multiplier;
+   public static final ConfigValue<Double> enrage_lower_speed;
+   public static final ConfigValue<Double> enraged_speed_multiplier;
+   public static final ConfigValue<Double> enraged_damage_multiplier;
+   public static final ConfigValue<Double> enraged_knockback_multiplier;
    public static final ConfigValue<Boolean> despawns;
    public static final ForgeConfigSpec SPEC;
 
@@ -71,13 +71,13 @@ public final class MutantHoglinCommonConfig {
       BUILDER.push("STATS");
       exp_reward = BUILDER.define(List.of("Experience Reward (default: 45)"), 45);
       max_health = BUILDER.define(List.of("Max Health (default: 250)"), 250.0);
-      movement_speed = BUILDER.define(List.of("Movement Speed (default: 0.28)"), 0.28);
+      movement_speed = BUILDER.comment("Default: 0.28").define(List.of("Movement Speed"), 0.28);
       knockback_resistance = BUILDER.define(List.of("Knockback Resistance (default: 1)"), 1.0);
       armour = BUILDER.define(List.of("Armour Value (default: 12)"), 12.0);
       armour_toughness = BUILDER.define(List.of("Armour Toughness (default: 0)"), 0.0);
       follow_player_distance = BUILDER.define(List.of("Target Players Range (in blocks, default: 64)"), 64.0);
       follow_non_player_distance = BUILDER.define(List.of("Target Mobs Range (in blocks, default: 20)"), 15.0);
-      attack_knockback = BUILDER.define(List.of("Melee Attack Knockback (default: 1.75)"), 1.75);
+      attack_knockback = BUILDER.comment("Default: 1.75").define(List.of("Melee Attack Knockback"), 1.75);
       basic_attack_damage = BUILDER.define(List.of("Melee Attack Damage (default: 8)"), 8.0);
       stomp_attack_damage = BUILDER.define(List.of("Stomp Attack Damage (default: 4)"), 4.0);
       stomp_attack_range = BUILDER.define(List.of("Stomp Attack Range (in blocks, default: 25)"), 25.0);
@@ -117,8 +117,7 @@ public final class MutantHoglinCommonConfig {
       max_kick_attack_distance = BUILDER.define(List.of("Kick Attack Maximum Use Distance (in blocks, default: 4)"), 4.0);
       kick_cooldown = BUILDER.define(List.of("Kick Attack Cooldown (in ticks, default: 40)"), 40);
       attacks_players = BUILDER.define(List.of("Attacks Players (default: true)"), true);
-      following_movement_speed_multiplier = BUILDER.define(
-      List.of("Following Target Movement Speed Multiplier (default: 1.3)"), 1.3
+      following_movement_speed_multiplier = BUILDER.comment("Default: 1.3").define(List.of("Following Target Movement Speed Multiplier"), 1.3
    );
       follow_target_wanted_distance = BUILDER.define(
       List.of("Following Target Close Enough Distance (in blocks, default: 0)"), 0.0
@@ -136,20 +135,16 @@ public final class MutantHoglinCommonConfig {
       death_griefing = BUILDER.define(List.of("Death Griefing (default: true)"), true);
       BUILDER.pop();
       BUILDER.push("ENRAGING");
-      enrage_amount = BUILDER.define(
-      List.of("Hurt Enrage Amount (stacks, Mutant Hoglin is fully enraged when enragedAmount reaches 1, default: 0.15)"), 0.15F
+      enrage_amount = BUILDER.comment("Default: 0.15").define(List.of("Hurt Enrage Amount (stacks, Mutant Hoglin is fully enraged when enragedAmount reaches 1)"), 0.15
    );
       enrage_duration = BUILDER.define(List.of("Hurt Enrage Duration (in ticks, stacks, default: 40)"), 40);
       max_enrage_duration = BUILDER.define(List.of("Maximum Enrage Duration (in ticks, default: 200)"), 200);
-      enrage_lower_speed = BUILDER.define(List.of("Enrage Lower Speed (per tick, default: 0.05)"), 0.05F);
-      enraged_speed_multiplier = BUILDER.define(
-      List.of("Enraged Speed Multiplier (end result is 1 + enragedAmount * this, default: 0.25)"), 0.25F
+      enrage_lower_speed = BUILDER.comment("Default: 0.05").define(List.of("Enrage Lower Speed (per tick)"), 0.05);
+      enraged_speed_multiplier = BUILDER.comment("Default: 0.25").define(List.of("Enraged Speed Multiplier (end result is 1 + enragedAmount * this)"), 0.25
    );
-      enraged_damage_multiplier = BUILDER.define(
-      List.of("Enraged Damage Multiplier (end result is 1 + enragedAmount * this, default: 0.5)"), 0.5F
+      enraged_damage_multiplier = BUILDER.comment("Default: 0.5").define(List.of("Enraged Damage Multiplier (end result is 1 + enragedAmount * this)"), 0.5
    );
-      enraged_knockback_multiplier = BUILDER.define(
-      List.of("Enraged Knockback Multiplier (end result is 1 + enragedAmount * this, default: 0.5)"), 0.5F
+      enraged_knockback_multiplier = BUILDER.comment("Default: 0.5").define(List.of("Enraged Knockback Multiplier (end result is 1 + enragedAmount * this)"), 0.5
    );
       BUILDER.pop();
       BUILDER.push("SPAWNING");

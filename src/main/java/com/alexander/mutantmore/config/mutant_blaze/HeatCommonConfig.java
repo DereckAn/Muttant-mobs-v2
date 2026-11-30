@@ -15,7 +15,7 @@ public final class HeatCommonConfig {
 
    static {
       BUILDER = new Builder();
-      cool_down_speed = BUILDER.define(List.of("Cool Down Speed (per tick, default: 0.025)"), 0.025);
+      cool_down_speed = BUILDER.comment("Default: 0.025").define(List.of("Cool Down Speed (per tick)"), 0.025);
       cool_down_delay = BUILDER.define(List.of("Cool Down Delay (in ticks, default: 40)"), 40);
       damage_interval = BUILDER.define(List.of("Damage Interval (in ticks, default: 20)"), 20);
       damage = BUILDER.define(List.of("Damage (default: 2)"), 2.0);

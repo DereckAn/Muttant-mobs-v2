@@ -13,7 +13,7 @@ public class MutantBlazeRewardsClientConfig {
    static {
       BUILDER = new Builder();
       BUILDER.push("MUTANT BLAZE SHIELDS");
-      shields_first_person_opacity = BUILDER.define(List.of("First Person Opacity (default: 0.15)"), 0.15);
+      shields_first_person_opacity = BUILDER.comment("Default: 0.15").define(List.of("First Person Opacity"), 0.15);
       BUILDER.pop();
       SPEC = BUILDER.build();
    }

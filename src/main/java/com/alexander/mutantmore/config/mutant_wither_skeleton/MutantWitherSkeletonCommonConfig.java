@@ -93,9 +93,8 @@ public final class MutantWitherSkeletonCommonConfig {
       BUILDER.push("STATS");
       exp_reward = BUILDER.define(List.of("Experience Reward (default: 40)"), 40);
       max_health = BUILDER.define(List.of("Max Health (default: 200)"), 200.0);
-      movement_speed = BUILDER.define(List.of("Movement Speed (default: 0.27)"), 0.27);
-      crouching_movement_speed_decrease = BUILDER.define(
-      List.of("Crouching Movement Speed Decrease (default: 0.05)"), 0.05
+      movement_speed = BUILDER.comment("Default: 0.27").define(List.of("Movement Speed"), 0.27);
+      crouching_movement_speed_decrease = BUILDER.comment("Default: 0.05").define(List.of("Crouching Movement Speed Decrease"), 0.05
    );
       knockback_resistance = BUILDER.define(List.of("Knockback Resistance (default: 1)"), 1.0);
       armour = BUILDER.define(List.of("Armour Value (default: 6)"), 6.0);
@@ -103,7 +102,7 @@ public final class MutantWitherSkeletonCommonConfig {
       follow_player_distance = BUILDER.define(List.of("Target Players Distance (default: 64)"), 64.0);
       follow_non_player_distance = BUILDER.define(List.of("Target Mobs Distance (default: 15)"), 15.0);
       melee_attack_damage = BUILDER.define(List.of("Melee Attack Damage (default: 8)"), 8.0);
-      melee_attack_knockback = BUILDER.define(List.of("Melee Attack Knockback (default: 0.2)"), 0.2);
+      melee_attack_knockback = BUILDER.comment("Default: 0.2").define(List.of("Melee Attack Knockback"), 0.2);
       melee_attack_leech_amount = BUILDER.define(List.of("Melee Attack Health Leeched (default: 4)"), 4.0);
       melee_attack_wither_length = BUILDER.define(
       List.of("Melee Attack Wither Effect Duration (in ticks, default: 200)"), 200
@@ -157,8 +156,7 @@ public final class MutantWitherSkeletonCommonConfig {
       uses_melee_attack = BUILDER.define(List.of("Uses Melee Attack (default: true)"), true);
       melee_attack_cooldown = BUILDER.define(List.of("Melee Attack Cooldown (in ticks, default: 10)"), 10);
       max_melee_attack_distance = BUILDER.define(List.of("Melee Attack Maximum Use Distance (in blocks, default: 3)"), 3.0);
-      max_melee_attack_damage_distance = BUILDER.define(
-      List.of("Melee Attack Maximum Damage Distance (in blocks, default: 3.5)"), 3.5
+      max_melee_attack_damage_distance = BUILDER.comment("Default: 3.5").define(List.of("Melee Attack Maximum Damage Distance (in blocks)"), 3.5
    );
       uses_rib_crush = BUILDER.define(List.of("Uses Rib Crush Attack (default: true)"), true);
       min_rib_crush_cooldown = BUILDER.define(List.of("Rib Crush Attack Minimum Cooldown (in ticks, default: 100)"), 100);
@@ -166,8 +164,7 @@ public final class MutantWitherSkeletonCommonConfig {
       max_rib_crush_distance = BUILDER.define(
       List.of("Rib Crush Attack Maximum Use Distance (in blocks, default: 3)"), 3.0
    );
-      max_rib_crush_damage_distance = BUILDER.define(
-      List.of("Rib Crush Attack Maximum Damage Distance (in blocks, default: 3.5)"), 3.5
+      max_rib_crush_damage_distance = BUILDER.comment("Default: 3.5").define(List.of("Rib Crush Attack Maximum Damage Distance (in blocks)"), 3.5
    );
       uses_wither_slash = BUILDER.define(List.of("Uses Wither Slash Attack (default: true)"), true);
       min_wither_slash_cooldown = BUILDER.define(
@@ -199,8 +196,7 @@ public final class MutantWitherSkeletonCommonConfig {
    );
       attacks_players = BUILDER.define(List.of("Attacks Players (default: true)"), true);
       attacks_baby_turtles = BUILDER.define(List.of("Attacks Baby Turtles (default: true)"), true);
-      following_movement_speed_multiplier = BUILDER.define(
-      List.of("Following Target Movement Speed Multiplier (default: 1.5)"), 1.5
+      following_movement_speed_multiplier = BUILDER.comment("Default: 1.5").define(List.of("Following Target Movement Speed Multiplier"), 1.5
    );
       following_target_distance = BUILDER.define(
       List.of("Following Target Close Enough Distance (in blocks, default: 0)"), 0.0

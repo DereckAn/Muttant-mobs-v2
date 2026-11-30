@@ -94,11 +94,11 @@ public final class MutantBlazeCommonConfig {
       BUILDER.push("STATS");
       exp_reward = BUILDER.define(List.of("Experience Reward (default: 50)"), 50);
       max_health = BUILDER.define(List.of("Max Health (default: 250)"), 250.0);
-      movement_speed = BUILDER.define(List.of("Movement Speed (default: 0.25)"), 0.25);
-      flying_sideways_speed = BUILDER.define(List.of("Fly Sideways Speed (default: 0.2)"), 0.2);
-      flying_sideways_change_speed = BUILDER.define(List.of("Fly Sideways Change Direction Speed (default: 0.004)"), 0.004);
-      flying_movement_speed = BUILDER.define(List.of("Fly Forwards/Backwards Speed (default: 0.25)"), 0.25);
-      flying_vertical_speed = BUILDER.define(List.of("Fly Upwards Speed (default: 0.1)"), 0.1);
+      movement_speed = BUILDER.comment("Default: 0.25").define(List.of("Movement Speed"), 0.25);
+      flying_sideways_speed = BUILDER.comment("Default: 0.2").define(List.of("Fly Sideways Speed"), 0.2);
+      flying_sideways_change_speed = BUILDER.comment("Default: 0.004").define(List.of("Fly Sideways Change Direction Speed"), 0.004);
+      flying_movement_speed = BUILDER.comment("Default: 0.25").define(List.of("Fly Forwards/Backwards Speed"), 0.25);
+      flying_vertical_speed = BUILDER.comment("Default: 0.1").define(List.of("Fly Upwards Speed"), 0.1);
       knockback_resistance = BUILDER.define(List.of("Knockback Resistance (default: 1)"), 1.0);
       armour = BUILDER.define(List.of("Armour Value (default: 10)"), 10.0);
       armour_toughness = BUILDER.define(List.of("Armour Toughness Value (default: 0)"), 0.0);
@@ -116,7 +116,7 @@ public final class MutantBlazeCommonConfig {
       stun_shockwave_disable_shield_length = BUILDER.define(
       List.of("Stun Shockwave Disable Shields Duration (in ticks, default: 100)"), 100
    );
-      stun_shockwave_range = BUILDER.define(List.of("Stun Shockwave Range (default: 7.5)"), 7.5);
+      stun_shockwave_range = BUILDER.comment("Default: 7.5").define(List.of("Stun Shockwave Range"), 7.5);
       ignores_invulnerability_time = BUILDER.define(List.of("Attacks Ignore Hurt Invulnerability (default: true)"), true);
       shield_regenerate_speed = BUILDER.define(List.of("Shield Broken Duration (in ticks, default: 300)"), 300);
       BUILDER.pop();
@@ -168,8 +168,7 @@ public final class MutantBlazeCommonConfig {
       stop_flying_time = BUILDER.define(List.of("Flies For (in ticks, default: 300)"), 300);
       fly_cooldown = BUILDER.define(List.of("Fly Cooldown (in ticks, default: 400)"), 400);
       avoids_corridors = BUILDER.define(List.of("Avoids Corridors (default: true)"), true);
-      avoid_corridor_movement_speed_multiplier = BUILDER.define(
-      List.of("Avoiding Corridor Movement Speed Multiplier (default: 1.5)"), 1.5
+      avoid_corridor_movement_speed_multiplier = BUILDER.comment("Default: 1.5").define(List.of("Avoiding Corridor Movement Speed Multiplier"), 1.5
    );
       avoids_target = BUILDER.define(List.of("Avoids Target (default: true)"), true);
       avoid_target_max_range = BUILDER.define(
@@ -178,12 +177,10 @@ public final class MutantBlazeCommonConfig {
       stop_avoiding_target_min_distance = BUILDER.define(
       List.of("Stop Avoiding Target Minimum Distance (in blocks, default: 15)"), 15.0
    );
-      avoid_target_movement_speed_multiplier = BUILDER.define(
-      List.of("Avoiding Target Movement Speed Multiplier (default: 1.35)"), 1.35
+      avoid_target_movement_speed_multiplier = BUILDER.comment("Default: 1.35").define(List.of("Avoiding Target Movement Speed Multiplier"), 1.35
    );
       attacks_players = BUILDER.define(List.of("Attacks Players (default: true)"), true);
-      following_movement_speed_multiplier = BUILDER.define(
-      List.of("Following Target Movement Speed Multiplier (default: 1.35)"), 1.35
+      following_movement_speed_multiplier = BUILDER.comment("Default: 1.35").define(List.of("Following Target Movement Speed Multiplier"), 1.35
    );
       following_target_distance = BUILDER.define(
       List.of("Following Target Close Enough Distance (in blocks, default: 20)"), 20.0
@@ -217,7 +214,7 @@ public final class MutantBlazeCommonConfig {
       BUILDER.push("HEAT ZONE");
       heat_range = BUILDER.define(List.of("Heat Zone Horizontal Radius (in blocks, default: 10)"), 10.0);
       heat_range_y = BUILDER.define(List.of("Heat Zone Vertical Radius (in blocks, default: 5)"), 5.0);
-      heat_speed = BUILDER.define(List.of("Heat Speed (per tick, default: 0.005)"), 0.005);
+      heat_speed = BUILDER.comment("Default: 0.005").define(List.of("Heat Speed (per tick)"), 0.005);
       heats_fire_immune_mobs = BUILDER.define(List.of("Affects Fire Immune Mobs (default: false)"), false);
       BUILDER.pop();
       BUILDER.push("SPAWNING");

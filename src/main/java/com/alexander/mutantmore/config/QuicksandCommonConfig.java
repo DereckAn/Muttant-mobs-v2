@@ -18,10 +18,9 @@ public final class QuicksandCommonConfig {
       BUILDER = new Builder();
       min_lifespan = BUILDER.define(List.of("Minimum Lifespan (in ticks, default: 200)"), 200);
       max_lifespan = BUILDER.define(List.of("Maximum Lifespan (in ticks, default: 400)"), 400);
-      horizontal_movement_multiplication = BUILDER.define(
-      List.of("Mob Horizontal Movement Multiplier (default: 0.75)"), 0.75
+      horizontal_movement_multiplication = BUILDER.comment("Default: 0.75").define(List.of("Mob Horizontal Movement Multiplier"), 0.75
    );
-      vertical_movement_multiplication = BUILDER.define(List.of("Mob Vertical Movement Multiplier (default: 0.5)"), 0.5);
+      vertical_movement_multiplication = BUILDER.comment("Default: 0.5").define(List.of("Mob Vertical Movement Multiplier"), 0.5);
       player_quicksand_doesnt_vanish = BUILDER.define(
       List.of("Player-Placed Quicksand Doesn't Despawn (default: true)"), true
    );

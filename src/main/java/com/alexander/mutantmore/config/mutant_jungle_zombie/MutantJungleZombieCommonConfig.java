@@ -68,7 +68,7 @@ public final class MutantJungleZombieCommonConfig {
       BUILDER.push("STATS");
       exp_reward = BUILDER.define(List.of("Experience Reward (default: 40)"), 40);
       max_health = BUILDER.define(List.of("Max Health (default: 60)"), 60.0);
-      movement_speed = BUILDER.define(List.of("Movement Speed (default: 0.24)"), 0.24);
+      movement_speed = BUILDER.comment("Default: 0.24").define(List.of("Movement Speed"), 0.24);
       knockback_resistance = BUILDER.define(List.of("Knockback Resistance (default: 1)"), 1.0);
       armour = BUILDER.define(List.of("Armour Value (default: 2)"), 2.0);
       armour_toughness = BUILDER.define(List.of("Armour Toughness Value (default: 0)"), 0.0);
@@ -121,7 +121,7 @@ public final class MutantJungleZombieCommonConfig {
       uses_vine_attack = BUILDER.define(List.of("Uses Vine Attack (default: true)"), true);
       max_vine_attack_distance = BUILDER.define(List.of("Vine Attack Maximum Use Distance (in blocks, default: 9)"), 9.0);
       vine_attack_cooldown = BUILDER.define(List.of("Vine Attack Cooldown (in ticks, default: 20)"), 20);
-      uses_slam_attack = BUILDER.define(List.of("Uses Strangle Attack (default: true)"), true);
+      uses_slam_attack = BUILDER.define(List.of("Uses Slam Attack (default: true)"), true);
       max_slam_attack_distance = BUILDER.define(List.of("Slam Attack Maximum Use Distance (in blocks, default: 13)"), 13.0);
       max_slam_attack_grab_distance = BUILDER.define(
       List.of("Slam Attack Maximum Grab Distance (in blocks, default: 13)"), 13.0
@@ -133,8 +133,7 @@ public final class MutantJungleZombieCommonConfig {
       min_jump_distance_y = BUILDER.define(List.of("Jump Ability Vertical Use Distance (in blocks, default: 5)"), 5.0);
       attacks_players = BUILDER.define(List.of("Attacks Players (default: true)"), true);
       attacks_baby_turtles = BUILDER.define(List.of("Attacks Baby Turtles (default: true)"), true);
-      following_movement_speed_multiplier = BUILDER.define(
-      List.of("Following Target Movement Speed Multiplier (default: 1.5)"), 1.5
+      following_movement_speed_multiplier = BUILDER.comment("Default: 1.5").define(List.of("Following Target Movement Speed Multiplier"), 1.5
    );
       follow_target_wanted_distance = BUILDER.define(
       List.of("Following Target Close Enough Distance (in blocks, default: 0)"), 0.0

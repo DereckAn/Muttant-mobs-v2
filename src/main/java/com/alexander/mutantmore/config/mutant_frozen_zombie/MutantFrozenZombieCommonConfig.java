@@ -75,7 +75,7 @@ public final class MutantFrozenZombieCommonConfig {
       BUILDER.push("STATS");
       exp_reward = BUILDER.define(List.of("Experience Reward (default: 40)"), 40);
       max_health = BUILDER.define(List.of("Max Health (default: 100)"), 100.0);
-      movement_speed = BUILDER.define(List.of("Movement Speed (default: 0.22)"), 0.22);
+      movement_speed = BUILDER.comment("Default: 0.22").define(List.of("Movement Speed"), 0.22);
       knockback_resistance = BUILDER.define(List.of("Knockback Resistance (default: 1)"), 1.0);
       armour = BUILDER.define(List.of("Armour Value (default: 2)"), 2.0);
       armour_toughness = BUILDER.define(List.of("Armour Toughness (default: 0)"), 0.0);
@@ -158,11 +158,9 @@ public final class MutantFrozenZombieCommonConfig {
    );
       attacks_players = BUILDER.define(List.of("Attacks Players (default: true)"), true);
       attacks_baby_turtles = BUILDER.define(List.of("Attacks Baby Turtles (default: true)"), true);
-      following_movement_speed_multiplier = BUILDER.define(
-      List.of("Following Target Movement Speed Multiplier (default: 1.2)"), 1.2
+      following_movement_speed_multiplier = BUILDER.comment("Default: 1.2").define(List.of("Following Target Movement Speed Multiplier"), 1.2
    );
-      following_movement_speed_multiplier_snowstorm = BUILDER.define(
-      List.of("Following Target Movement Speed Multiplier Snowstorm (default: 1.6)"), 1.6
+      following_movement_speed_multiplier_snowstorm = BUILDER.comment("Default: 1.6").define(List.of("Following Target Movement Speed Multiplier Snowstorm"), 1.6
    );
       follow_target_wanted_distance = BUILDER.define(
       List.of("Following Target Close Enough Distance (in blocks, default: 20)"), 20.0

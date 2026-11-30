@@ -35,8 +35,8 @@ public class MutantHuskRewardsCommonConfig {
       hammer_shockwave_length = BUILDER.define(List.of("Shockwave Length (default: 5)"), 5);
       hammer_shockwave_cooldown = BUILDER.define(List.of("Shockwave Cooldown (in ticks, default: 40)"), 40);
       hammer_shockwave_damage = BUILDER.define(List.of("Shockwave Damage (default: 6)"), 6.0);
-      hammer_shockwave_knockback = BUILDER.define(List.of("Shockwave Knockback (default: 0.5)"), 0.5);
-      hammer_geyser_knockback = BUILDER.define(List.of("Geyser Knockback (default: 0.8)"), 0.8);
+      hammer_shockwave_knockback = BUILDER.comment("Default: 0.5").define(List.of("Shockwave Knockback"), 0.5);
+      hammer_geyser_knockback = BUILDER.comment("Default: 0.8").define(List.of("Geyser Knockback"), 0.8);
       hammer_shockwave_durability_consumption = BUILDER.define(
       List.of("Shockwave Durability Consumption (default: 5)"), 5
    );

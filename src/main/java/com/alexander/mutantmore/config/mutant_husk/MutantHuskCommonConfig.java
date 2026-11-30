@@ -77,7 +77,7 @@ public final class MutantHuskCommonConfig {
       BUILDER.push("STATS");
       exp_reward = BUILDER.define(List.of("Experience Reward (default: 40)"), 40);
       max_health = BUILDER.define(List.of("Max Health (default: 180)"), 180.0);
-      movement_speed = BUILDER.define(List.of("Movement Speed (default: 0.24)"), 0.24);
+      movement_speed = BUILDER.comment("Default: 0.24").define(List.of("Movement Speed"), 0.24);
       knockback_resistance = BUILDER.define(List.of("Knockback Resistance (default: 1)"), 1.0);
       armour = BUILDER.define(List.of("Armour Value (default: 4)"), 4.0);
       armour_toughness = BUILDER.define(List.of("Armour Toughness Value (default: 0)"), 0.0);
@@ -150,8 +150,7 @@ public final class MutantHuskCommonConfig {
       max_geyser_attack_cooldown = BUILDER.define(List.of("Geyser Attack Maximum Cooldown (in ticks, default: 400)"), 400);
       attacks_players = BUILDER.define(List.of("Attacks Players (default: true)"), true);
       attacks_baby_turtles = BUILDER.define(List.of("Attacks Baby Turtles (default: true)"), true);
-      following_movement_speed_multiplier = BUILDER.define(
-      List.of("Following Target Movement Speed Multiplier (default: 1.2)"), 1.2
+      following_movement_speed_multiplier = BUILDER.comment("Default: 1.2").define(List.of("Following Target Movement Speed Multiplier"), 1.2
    );
       follow_target_wanted_distance = BUILDER.define(
       List.of("Following Target Close Enough Distance (in blocks, default: 10)"), 10.0

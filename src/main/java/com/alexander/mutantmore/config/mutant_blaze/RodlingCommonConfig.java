@@ -56,7 +56,7 @@ public final class RodlingCommonConfig {
       hostile_max_health = BUILDER.define(List.of("Max Health (default: 10)"), 10.0);
       hostile_armour = BUILDER.define(List.of("Armour Value (default: 0)"), 0.0);
       hostile_armour_toughness = BUILDER.define(List.of("Armour Toughness Value (default: 0)"), 0.0);
-      hostile_movement_speed = BUILDER.define(List.of("Movement Speed (default: 0.125)"), 0.125);
+      hostile_movement_speed = BUILDER.comment("Default: 0.125").define(List.of("Movement Speed"), 0.125);
       hostile_follow_range = BUILDER.define(List.of("Target Players Range (in blocks, default: 30)"), 30.0);
       hostile_knockback_resistance = BUILDER.define(List.of("Knockback Resistance (default: 0)"), 0.0);
       hostile_ignores_invulnerability_time = BUILDER.define(
@@ -65,11 +65,9 @@ public final class RodlingCommonConfig {
       hostile_fireball_griefing = BUILDER.define(List.of("Fireball Griefing (default: true)"), true);
       hostile_shield_regenerate_speed = BUILDER.define(List.of("Shield Broken Duration (in ticks, default: 150)"), 150);
       hostile_attacks_players = BUILDER.define(List.of("Attacks Players (default: true)"), true);
-      hostile_following_movement_speed_multiplier = BUILDER.define(
-      List.of("Following Target Movement Speed Multiplier (default: 1.5)"), 1.5
+      hostile_following_movement_speed_multiplier = BUILDER.comment("Default: 1.5").define(List.of("Following Target Movement Speed Multiplier"), 1.5
    );
-      hostile_following_target_distance = BUILDER.define(
-      List.of("Following Target Close Enough Distance (in blocks, default: 7.5)"), 7.5
+      hostile_following_target_distance = BUILDER.comment("Default: 7.5").define(List.of("Following Target Close Enough Distance (in blocks)"), 7.5
    );
       BUILDER.pop();
       BUILDER.push("TAMED");
@@ -81,7 +79,7 @@ public final class RodlingCommonConfig {
       tamed_max_health = BUILDER.define(List.of("Max Health (default: 15)"), 15.0);
       tamed_armour = BUILDER.define(List.of("Armour Value (default: 0)"), 0.0);
       tamed_armour_toughness = BUILDER.define(List.of("Armour Toughness Value (default: 0)"), 0.0);
-      tamed_movement_speed = BUILDER.define(List.of("Movement Speed (default: 0.125)"), 0.125);
+      tamed_movement_speed = BUILDER.comment("Default: 0.125").define(List.of("Movement Speed"), 0.125);
       tamed_follow_range = BUILDER.define(List.of("Target Mobs Range (in blocks, default: 20)"), 20.0);
       tamed_knockback_resistance = BUILDER.define(List.of("Knockback Resistance (default: 0)"), 0.0);
       tamed_ignores_invulnerability_time = BUILDER.define(
@@ -91,17 +89,13 @@ public final class RodlingCommonConfig {
       tamed_fed_heal_percent = BUILDER.define(List.of("Fed Heal Amount (in percent, default: 20)"), 20);
       tamed_heal_time = BUILDER.define(List.of("Fed Heal Duration (in ticks, default: 100)"), 100);
       tamed_friendly_fire = BUILDER.define(List.of("Friendly Fire (default: false)"), false);
-      tamed_following_movement_speed_multiplier = BUILDER.define(
-      List.of("Following Target Movement Speed Multiplier (default: 1.5)"), 1.5
+      tamed_following_movement_speed_multiplier = BUILDER.comment("Default: 1.5").define(List.of("Following Target Movement Speed Multiplier"), 1.5
    );
-      tamed_follow_target_wanted_distance = BUILDER.define(
-      List.of("Following Target Close Enough Distance (in blocks, default: 7.5)"), 7.5
+      tamed_follow_target_wanted_distance = BUILDER.comment("Default: 7.5").define(List.of("Following Target Close Enough Distance (in blocks)"), 7.5
    );
-      tamed_follow_owner_movement_speed_multiplier = BUILDER.define(
-      List.of("Following Owner Movement Speed Multiplier (default: 1.5)"), 1.5
+      tamed_follow_owner_movement_speed_multiplier = BUILDER.comment("Default: 1.5").define(List.of("Following Owner Movement Speed Multiplier"), 1.5
    );
-      tamed_follow_owner_start_min_distance = BUILDER.define(
-      List.of("Start Following Owner Minimum Distance (in blocks, default: 7.5)"), 7.5
+      tamed_follow_owner_start_min_distance = BUILDER.comment("Default: 7.5").define(List.of("Start Following Owner Minimum Distance (in blocks)"), 7.5
    );
       tamed_follow_owner_stop_max_distance = BUILDER.define(
       List.of("Stop Following Owner Maximum Distance (in blocks, default: 5)"), 5.0
