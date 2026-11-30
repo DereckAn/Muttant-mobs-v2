@@ -52,8 +52,9 @@ Blaze extras: heat hearts (burning heart sprites at full heat, `mixin/client/Hea
 
 Mutation overlay: a mob being mutated gets the original's tinted dissolve overlay, spreading as the mutation progresses (`client/MutatingLayer`, off with classic mutations).
 
+End City sentries: when a datapack turns on `spawnsNaturally` for the shulker mutation type, each End City sentry spot has a 1 in `naturalSpawnChance` chance of a Mutant Shulker instead (`mixin/EndCityPieceMixin`).
+
 Deferred to later passes:
-- Mutant Shulkers at End City sentry spots (only happens if a datapack turns natural spawns on).
 - Custom "mutant" boss-bar textures. The bar is a vanilla one for now, and it's off by default in the config anyway.
 
 ## How the port was made

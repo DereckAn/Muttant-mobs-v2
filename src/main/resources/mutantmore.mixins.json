@@ -12,7 +12,8 @@
     "MutatingMobMixin",
     "MutatingLivingEntityMixin",
     "NaturalMutantSpawnMixin",
-    "WanderingTraderMixin"
+    "WanderingTraderMixin",
+    "EndCityPieceMixin"
   ],
   "client": [
     "client.CameraMixin",
