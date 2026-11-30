@@ -105,6 +105,7 @@ public class MutantMoreClient implements ClientModInitializer {
       ParticleProviderRegistry.getInstance().register(ParticleTypeInit.RODLING_CHARGE_SHOT, sprites -> new com.alexander.mutantmore.particles.MutantBlazeParticles.ChargeShot.Provider(sprites, true));
       ParticleProviderRegistry.getInstance().register(ParticleTypeInit.HEAT, sprites -> new com.alexander.mutantmore.particles.SnowstormParticle.Provider(sprites, true));
       com.alexander.mutantmore.heat.HeatClient.register();
+      com.alexander.mutantmore.client.MutatingLayer.register();
       // Mutant Wither Skeleton
       MutantWitherSkeletonArmourClient.register();
       // Shulker Shield and Leafblower

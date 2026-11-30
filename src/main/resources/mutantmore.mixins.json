@@ -18,7 +18,8 @@
     "client.CameraMixin",
     "client.HumanoidModelMixin",
     "client.MusicManagerMixin",
-    "client.HeartTypeMixin"
+    "client.HeartTypeMixin",
+    "client.LivingEntityRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1

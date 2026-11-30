@@ -50,8 +50,10 @@ Armour layer: the Husk, Frozen Zombie, Jungle Zombie and Wither Skeleton show wo
 
 Blaze extras: heat hearts (burning heart sprites at full heat, `mixin/client/HeartTypeMixin`, toggled by "Retexture Hearts When Heated") and the Rodling Checker side list: switch to any of your Rodlings within 20 blocks, or tick several and change their settings and name together.
 
+Mutation overlay: a mob being mutated gets the original's tinted dissolve overlay, spreading as the mutation progresses (`client/MutatingLayer`, off with classic mutations).
+
 Deferred to later passes:
-- Mutation extras: the glowing overlay drawn on a mob while it mutates, and Mutant Shulkers at End City sentry spots (that one only happens if a datapack turns natural spawns on).
+- Mutant Shulkers at End City sentry spots (only happens if a datapack turns natural spawns on).
 - Custom "mutant" boss-bar textures. The bar is a vanilla one for now, and it's off by default in the config anyway.
 
 ## How the port was made
